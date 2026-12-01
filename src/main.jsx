@@ -9,6 +9,10 @@ ReactDOM.createRoot(document.getElementById('root')).render(
     <App />
   </React.StrictMode>
 );
+ 
+// I just added a comment !
+// Will this comment even be acknowledged !
+//BABA-LEWA
 
 
 // Aowa ! Ke lekaka .
