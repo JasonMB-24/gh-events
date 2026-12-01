@@ -1,10 +1,22 @@
 name: Events Demo 1
 
 on:
-  pull_request: # this is the event
+
+  pull_request: # Event 1
     types:
-      - opened # this is the activity type
-  workflow_dispatch:
+      - opened # activity type
+  
+  workflow_dispatch: # Event 2
+  
+  push: # Event 3
+    branches: # filter
+      - main
+      - 'dev-*' # 
+      - 'feat/**'
+    paths-ignore:
+      - '.github/workflows/*'
+
+
 
 jobs:
   deploy:
